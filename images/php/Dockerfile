@@ -1,1 +1,0 @@
-FROM ghcr.io/programie/php-docker
