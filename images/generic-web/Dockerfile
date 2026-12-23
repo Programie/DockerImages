@@ -14,7 +14,7 @@ ENV PATH=/root/.volta/bin:$PATH
 COPY --chmod=755 etc/cont-init.d /etc/cont-init.d
 
 RUN apt-get update && apt-get install -y curl git xz-utils && \
-    install-php ${PHP_VERSION} curl intl mbstring pdo-mysql xml && \
+    install-php ${PHP_VERSION} curl intl mbstring pdo-mysql xml zip && \
     a2enmod rewrite && \
     curl -o /usr/local/bin/composer https://getcomposer.org/download/latest-stable/composer.phar && \
     chmod +x /usr/local/bin/composer && \
